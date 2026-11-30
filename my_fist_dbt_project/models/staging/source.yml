@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_tables
+    database: lakeflow
+    schema: dbt
+    tables:
+      - name: orders
+      - name: incremental_orders
+      - name: customer_snapshort

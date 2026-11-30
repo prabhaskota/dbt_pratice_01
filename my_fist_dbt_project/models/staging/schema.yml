@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Cleaned and standardized orders"
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: amount
+        description: "This makes sure there are no negative numbers in the amount column"
+        data_tests:
+          - is_positive
+
+         
